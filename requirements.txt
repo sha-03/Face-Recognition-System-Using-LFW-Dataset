@@ -1,0 +1,11 @@
+numpy
+opencv-python
+matplotlib
+seaborn
+tqdm
+scikit-image
+scikit-learn
+tensorflow
+tensorflow-hub
+mtcnn
+jupyter
